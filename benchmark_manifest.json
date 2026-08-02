@@ -1,0 +1,40 @@
+{
+  "name": "EduAI-Bench reviewer release",
+  "n_unique_questions_analysis_export": 278,
+  "n_digitized_crops_scheduled": 582,
+  "campaign_export_note": "Full scored rows not shipped; reconstruct from ÖSYM 2025 and 2026 booklets + parser",
+  "composition_digitized_bank": {
+    "2025_TYT": 125,
+    "2025_AYT": 166,
+    "2026_TYT": 125,
+    "2026_AYT": 166
+  },
+  "composition_analysis_export": {
+    "2025_AYT": 166,
+    "2025_TYT": 112
+  },
+  "osym_sources": [
+    {
+      "year": 2025,
+      "title": "2025-YKS (TYT, AYT ve YDT) Temel Soru Kitapçıkları ve Cevap Anahtarları",
+      "url": "https://www.osym.gov.tr/2025yks-tyt-ayt-ve-ydt-temel-soru-kitapciklari-ve-cevap-anahtarlari"
+    },
+    {
+      "year": 2026,
+      "title": "2026-YKS (TYT, AYT ve YDT) Temel Soru Kitapçıkları ve Cevap Anahtarları",
+      "url": "https://www.osym.gov.tr/2026yks-tyt-ayt-ve-ydt-temel-soru-kitapciklari-ve-cevap-anahtarlari"
+    }
+  ],
+  "copyright": "ÖSYM retains copyright on booklet content. This repository does NOT redistribute PDFs, crops, or question texts. Obtain booklets from the official ÖSYM URLs above.",
+  "files": [
+    "benchmark_manifest.json",
+    "question_metadata.csv",
+    "answer_keys.csv",
+    "prompt_A.txt",
+    "prompt_B.txt",
+    "01_parser/parse_osym_booklets.py",
+    "02_benchmark_schema/eduai_bench_schema.json",
+    "04_analysis/benchmark_analysis/",
+    "05_sample_records/sample_results_redacted.json"
+  ]
+}

@@ -1,0 +1,279 @@
+question_id,year,exam_type,test_code,question_number,subject,content_mode,has_crop,correct_option
+2025_AYT_FEN_01,2025,AYT,FEN,1,Fen Bilimleri,image,True,E
+2025_AYT_FEN_02,2025,AYT,FEN,2,Fen Bilimleri,image,True,A
+2025_AYT_FEN_03,2025,AYT,FEN,3,Fen Bilimleri,image,True,E
+2025_AYT_FEN_04,2025,AYT,FEN,4,Fen Bilimleri,image,True,A
+2025_AYT_FEN_05,2025,AYT,FEN,5,Fen Bilimleri,image,True,B
+2025_AYT_FEN_06,2025,AYT,FEN,6,Fen Bilimleri,image,True,D
+2025_AYT_FEN_07,2025,AYT,FEN,7,Fen Bilimleri,image,True,A
+2025_AYT_FEN_08,2025,AYT,FEN,8,Fen Bilimleri,image,True,D
+2025_AYT_FEN_09,2025,AYT,FEN,9,Fen Bilimleri,image,True,B
+2025_AYT_FEN_10,2025,AYT,FEN,10,Fen Bilimleri,image,True,B
+2025_AYT_FEN_11,2025,AYT,FEN,11,Fen Bilimleri,image,True,A
+2025_AYT_FEN_12,2025,AYT,FEN,12,Fen Bilimleri,image,True,E
+2025_AYT_FEN_13,2025,AYT,FEN,13,Fen Bilimleri,image,True,E
+2025_AYT_FEN_14,2025,AYT,FEN,14,Fen Bilimleri,image,True,B
+2025_AYT_FEN_15,2025,AYT,FEN,15,Fen Bilimleri,image,True,B
+2025_AYT_FEN_16,2025,AYT,FEN,16,Fen Bilimleri,image,True,E
+2025_AYT_FEN_17,2025,AYT,FEN,17,Fen Bilimleri,image,True,E
+2025_AYT_FEN_18,2025,AYT,FEN,18,Fen Bilimleri,image,True,A
+2025_AYT_FEN_19,2025,AYT,FEN,19,Fen Bilimleri,image,True,A
+2025_AYT_FEN_20,2025,AYT,FEN,20,Fen Bilimleri,image,True,C
+2025_AYT_FEN_21,2025,AYT,FEN,21,Fen Bilimleri,image,True,E
+2025_AYT_FEN_22,2025,AYT,FEN,22,Fen Bilimleri,image,True,A
+2025_AYT_FEN_23,2025,AYT,FEN,23,Fen Bilimleri,image,True,A
+2025_AYT_FEN_24,2025,AYT,FEN,24,Fen Bilimleri,image,True,D
+2025_AYT_FEN_25,2025,AYT,FEN,25,Fen Bilimleri,image,True,B
+2025_AYT_FEN_26,2025,AYT,FEN,26,Fen Bilimleri,image,True,E
+2025_AYT_FEN_27,2025,AYT,FEN,27,Fen Bilimleri,image,True,C
+2025_AYT_FEN_28,2025,AYT,FEN,28,Fen Bilimleri,image,True,C
+2025_AYT_FEN_29,2025,AYT,FEN,29,Fen Bilimleri,image,True,E
+2025_AYT_FEN_30,2025,AYT,FEN,30,Fen Bilimleri,image,True,D
+2025_AYT_FEN_31,2025,AYT,FEN,31,Fen Bilimleri,image,True,D
+2025_AYT_FEN_32,2025,AYT,FEN,32,Fen Bilimleri,image,True,E
+2025_AYT_FEN_33,2025,AYT,FEN,33,Fen Bilimleri,image,True,C
+2025_AYT_FEN_34,2025,AYT,FEN,34,Fen Bilimleri,image,True,D
+2025_AYT_FEN_35,2025,AYT,FEN,35,Fen Bilimleri,image,True,C
+2025_AYT_FEN_36,2025,AYT,FEN,36,Fen Bilimleri,image,True,B
+2025_AYT_FEN_37,2025,AYT,FEN,37,Fen Bilimleri,image,True,D
+2025_AYT_FEN_38,2025,AYT,FEN,38,Fen Bilimleri,image,True,C
+2025_AYT_FEN_39,2025,AYT,FEN,39,Fen Bilimleri,image,True,B
+2025_AYT_FEN_40,2025,AYT,FEN,40,Fen Bilimleri,image,True,D
+2025_AYT_MAT_01,2025,AYT,MAT,1,Matematik,image,True,C
+2025_AYT_MAT_02,2025,AYT,MAT,2,Matematik,image,True,E
+2025_AYT_MAT_03,2025,AYT,MAT,3,Matematik,image,True,E
+2025_AYT_MAT_04,2025,AYT,MAT,4,Matematik,image,True,C
+2025_AYT_MAT_05,2025,AYT,MAT,5,Matematik,image,True,A
+2025_AYT_MAT_06,2025,AYT,MAT,6,Matematik,image,True,D
+2025_AYT_MAT_07,2025,AYT,MAT,7,Matematik,image,True,B
+2025_AYT_MAT_08,2025,AYT,MAT,8,Matematik,image,True,D
+2025_AYT_MAT_09,2025,AYT,MAT,9,Matematik,image,True,D
+2025_AYT_MAT_10,2025,AYT,MAT,10,Matematik,image,True,D
+2025_AYT_MAT_11,2025,AYT,MAT,11,Matematik,image,True,C
+2025_AYT_MAT_12,2025,AYT,MAT,12,Matematik,image,True,B
+2025_AYT_MAT_13,2025,AYT,MAT,13,Matematik,image,True,C
+2025_AYT_MAT_14,2025,AYT,MAT,14,Matematik,image,True,E
+2025_AYT_MAT_15,2025,AYT,MAT,15,Matematik,image,True,A
+2025_AYT_MAT_16,2025,AYT,MAT,16,Matematik,image,True,B
+2025_AYT_MAT_17,2025,AYT,MAT,17,Matematik,image,True,C
+2025_AYT_MAT_18,2025,AYT,MAT,18,Matematik,image,True,E
+2025_AYT_MAT_19,2025,AYT,MAT,19,Matematik,image,True,C
+2025_AYT_MAT_20,2025,AYT,MAT,20,Matematik,image,True,B
+2025_AYT_MAT_21,2025,AYT,MAT,21,Matematik,image,True,B
+2025_AYT_MAT_22,2025,AYT,MAT,22,Matematik,image,True,C
+2025_AYT_MAT_23,2025,AYT,MAT,23,Matematik,image,True,A
+2025_AYT_MAT_24,2025,AYT,MAT,24,Matematik,image,True,A
+2025_AYT_MAT_25,2025,AYT,MAT,25,Matematik,image,True,D
+2025_AYT_MAT_26,2025,AYT,MAT,26,Matematik,image,True,B
+2025_AYT_MAT_27,2025,AYT,MAT,27,Matematik,image,True,B
+2025_AYT_MAT_28,2025,AYT,MAT,28,Matematik,image,True,D
+2025_AYT_MAT_29,2025,AYT,MAT,29,Matematik,image,True,E
+2025_AYT_MAT_30,2025,AYT,MAT,30,Matematik,image,True,A
+2025_AYT_MAT_31,2025,AYT,MAT,31,Matematik,image,True,E
+2025_AYT_MAT_32,2025,AYT,MAT,32,Matematik,image,True,D
+2025_AYT_MAT_33,2025,AYT,MAT,33,Matematik,image,True,B
+2025_AYT_MAT_34,2025,AYT,MAT,34,Matematik,image,True,B
+2025_AYT_MAT_35,2025,AYT,MAT,35,Matematik,image,True,C
+2025_AYT_MAT_36,2025,AYT,MAT,36,Matematik,image,True,A
+2025_AYT_MAT_37,2025,AYT,MAT,37,Matematik,image,True,B
+2025_AYT_MAT_38,2025,AYT,MAT,38,Matematik,image,True,D
+2025_AYT_MAT_39,2025,AYT,MAT,39,Matematik,image,True,E
+2025_AYT_MAT_40,2025,AYT,MAT,40,Matematik,image,True,D
+2025_AYT_SB2_01,2025,AYT,SB2,1,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_02,2025,AYT,SB2,2,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_03,2025,AYT,SB2,3,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_04,2025,AYT,SB2,4,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_05,2025,AYT,SB2,5,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_06,2025,AYT,SB2,6,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_07,2025,AYT,SB2,7,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_08,2025,AYT,SB2,8,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_09,2025,AYT,SB2,9,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_10,2025,AYT,SB2,10,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_11,2025,AYT,SB2,11,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_12,2025,AYT,SB2,12,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_13,2025,AYT,SB2,13,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_14,2025,AYT,SB2,14,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_15,2025,AYT,SB2,15,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_16,2025,AYT,SB2,16,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_17,2025,AYT,SB2,17,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_18,2025,AYT,SB2,18,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_19,2025,AYT,SB2,19,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_20,2025,AYT,SB2,20,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_21,2025,AYT,SB2,21,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_22,2025,AYT,SB2,22,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_23,2025,AYT,SB2,23,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_24,2025,AYT,SB2,24,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_25,2025,AYT,SB2,25,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_26,2025,AYT,SB2,26,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_27,2025,AYT,SB2,27,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_28,2025,AYT,SB2,28,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_29,2025,AYT,SB2,29,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_30,2025,AYT,SB2,30,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_31,2025,AYT,SB2,31,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_32,2025,AYT,SB2,32,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_33,2025,AYT,SB2,33,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_34,2025,AYT,SB2,34,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_35,2025,AYT,SB2,35,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_36,2025,AYT,SB2,36,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_37,2025,AYT,SB2,37,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_38,2025,AYT,SB2,38,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_39,2025,AYT,SB2,39,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_40,2025,AYT,SB2,40,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_41,2025,AYT,SB2,41,Sosyal Bilimler-2,text,True,B
+2025_AYT_SB2_42,2025,AYT,SB2,42,Sosyal Bilimler-2,text,True,D
+2025_AYT_SB2_43,2025,AYT,SB2,43,Sosyal Bilimler-2,text,True,E
+2025_AYT_SB2_44,2025,AYT,SB2,44,Sosyal Bilimler-2,text,True,C
+2025_AYT_SB2_45,2025,AYT,SB2,45,Sosyal Bilimler-2,text,True,A
+2025_AYT_SB2_46,2025,AYT,SB2,46,Sosyal Bilimler-2,text,True,C
+2025_AYT_TDE-SB1_01,2025,AYT,TDE-SB1,1,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_02,2025,AYT,TDE-SB1,2,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_03,2025,AYT,TDE-SB1,3,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_04,2025,AYT,TDE-SB1,4,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_05,2025,AYT,TDE-SB1,5,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_06,2025,AYT,TDE-SB1,6,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_07,2025,AYT,TDE-SB1,7,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_08,2025,AYT,TDE-SB1,8,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_09,2025,AYT,TDE-SB1,9,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_10,2025,AYT,TDE-SB1,10,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_11,2025,AYT,TDE-SB1,11,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_12,2025,AYT,TDE-SB1,12,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_13,2025,AYT,TDE-SB1,13,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_14,2025,AYT,TDE-SB1,14,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_15,2025,AYT,TDE-SB1,15,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_16,2025,AYT,TDE-SB1,16,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_17,2025,AYT,TDE-SB1,17,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_18,2025,AYT,TDE-SB1,18,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_19,2025,AYT,TDE-SB1,19,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_20,2025,AYT,TDE-SB1,20,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_21,2025,AYT,TDE-SB1,21,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_22,2025,AYT,TDE-SB1,22,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_23,2025,AYT,TDE-SB1,23,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_24,2025,AYT,TDE-SB1,24,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_25,2025,AYT,TDE-SB1,25,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_26,2025,AYT,TDE-SB1,26,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_27,2025,AYT,TDE-SB1,27,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_28,2025,AYT,TDE-SB1,28,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_29,2025,AYT,TDE-SB1,29,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_30,2025,AYT,TDE-SB1,30,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_31,2025,AYT,TDE-SB1,31,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_32,2025,AYT,TDE-SB1,32,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_33,2025,AYT,TDE-SB1,33,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_34,2025,AYT,TDE-SB1,34,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_35,2025,AYT,TDE-SB1,35,Türk Dili ve Edebiyatı,text,True,A
+2025_AYT_TDE-SB1_36,2025,AYT,TDE-SB1,36,Türk Dili ve Edebiyatı,text,True,E
+2025_AYT_TDE-SB1_37,2025,AYT,TDE-SB1,37,Türk Dili ve Edebiyatı,text,True,B
+2025_AYT_TDE-SB1_38,2025,AYT,TDE-SB1,38,Türk Dili ve Edebiyatı,text,True,D
+2025_AYT_TDE-SB1_39,2025,AYT,TDE-SB1,39,Türk Dili ve Edebiyatı,text,True,C
+2025_AYT_TDE-SB1_40,2025,AYT,TDE-SB1,40,Türk Dili ve Edebiyatı,text,True,B
+2025_TYT_FEN_01,2025,TYT,FEN,1,Fen Bilimleri,image,True,B
+2025_TYT_FEN_02,2025,TYT,FEN,2,Fen Bilimleri,image,True,A
+2025_TYT_FEN_03,2025,TYT,FEN,3,Fen Bilimleri,image,True,D
+2025_TYT_FEN_04,2025,TYT,FEN,4,Fen Bilimleri,image,True,D
+2025_TYT_FEN_05,2025,TYT,FEN,5,Fen Bilimleri,image,True,A
+2025_TYT_FEN_06,2025,TYT,FEN,6,Fen Bilimleri,image,True,A
+2025_TYT_FEN_07,2025,TYT,FEN,7,Fen Bilimleri,image,True,E
+2025_TYT_FEN_08,2025,TYT,FEN,8,Fen Bilimleri,image,True,B
+2025_TYT_FEN_09,2025,TYT,FEN,9,Fen Bilimleri,image,True,D
+2025_TYT_FEN_10,2025,TYT,FEN,10,Fen Bilimleri,image,True,C
+2025_TYT_FEN_11,2025,TYT,FEN,11,Fen Bilimleri,image,True,C
+2025_TYT_FEN_12,2025,TYT,FEN,12,Fen Bilimleri,image,True,A
+2025_TYT_FEN_13,2025,TYT,FEN,13,Fen Bilimleri,image,True,B
+2025_TYT_FEN_14,2025,TYT,FEN,14,Fen Bilimleri,image,True,C
+2025_TYT_FEN_15,2025,TYT,FEN,15,Fen Bilimleri,image,True,E
+2025_TYT_FEN_16,2025,TYT,FEN,16,Fen Bilimleri,image,True,C
+2025_TYT_FEN_17,2025,TYT,FEN,17,Fen Bilimleri,image,True,A
+2025_TYT_FEN_18,2025,TYT,FEN,18,Fen Bilimleri,image,True,D
+2025_TYT_FEN_19,2025,TYT,FEN,19,Fen Bilimleri,image,True,C
+2025_TYT_FEN_20,2025,TYT,FEN,20,Fen Bilimleri,image,True,E
+2025_TYT_SOS_01,2025,TYT,SOS,1,Sosyal Bilimler,text,True,A
+2025_TYT_SOS_02,2025,TYT,SOS,2,Sosyal Bilimler,text,True,E
+2025_TYT_SOS_03,2025,TYT,SOS,3,Sosyal Bilimler,text,True,B
+2025_TYT_SOS_04,2025,TYT,SOS,4,Sosyal Bilimler,text,True,C
+2025_TYT_SOS_05,2025,TYT,SOS,5,Sosyal Bilimler,text,True,E
+2025_TYT_SOS_06,2025,TYT,SOS,6,Sosyal Bilimler,text,True,B
+2025_TYT_SOS_07,2025,TYT,SOS,7,Sosyal Bilimler,text,True,E
+2025_TYT_SOS_08,2025,TYT,SOS,8,Sosyal Bilimler,text,True,C
+2025_TYT_SOS_09,2025,TYT,SOS,9,Sosyal Bilimler,text,True,C
+2025_TYT_SOS_10,2025,TYT,SOS,10,Sosyal Bilimler,text,True,D
+2025_TYT_SOS_11,2025,TYT,SOS,11,Sosyal Bilimler,text,True,B
+2025_TYT_SOS_12,2025,TYT,SOS,12,Sosyal Bilimler,text,True,A
+2025_TYT_SOS_13,2025,TYT,SOS,13,Sosyal Bilimler,text,True,C
+2025_TYT_SOS_14,2025,TYT,SOS,14,Sosyal Bilimler,text,True,B
+2025_TYT_SOS_15,2025,TYT,SOS,15,Sosyal Bilimler,text,True,B
+2025_TYT_SOS_16,2025,TYT,SOS,16,Sosyal Bilimler,text,True,A
+2025_TYT_SOS_17,2025,TYT,SOS,17,Sosyal Bilimler,text,True,D
+2025_TYT_SOS_18,2025,TYT,SOS,18,Sosyal Bilimler,text,True,E
+2025_TYT_SOS_19,2025,TYT,SOS,19,Sosyal Bilimler,text,True,E
+2025_TYT_SOS_20,2025,TYT,SOS,20,Sosyal Bilimler,text,True,C
+2025_TYT_SOS_21,2025,TYT,SOS,21,Sosyal Bilimler,text,True,A
+2025_TYT_SOS_22,2025,TYT,SOS,22,Sosyal Bilimler,text,True,D
+2025_TYT_SOS_23,2025,TYT,SOS,23,Sosyal Bilimler,text,True,D
+2025_TYT_SOS_24,2025,TYT,SOS,24,Sosyal Bilimler,text,True,A
+2025_TYT_SOS_25,2025,TYT,SOS,25,Sosyal Bilimler,text,True,D
+2025_TYT_TEM_01,2025,TYT,TEM,1,Temel Matematik,image,True,D
+2025_TYT_TEM_02,2025,TYT,TEM,2,Temel Matematik,image,True,B
+2025_TYT_TEM_03,2025,TYT,TEM,3,Temel Matematik,image,True,E
+2025_TYT_TEM_04,2025,TYT,TEM,4,Temel Matematik,image,True,C
+2025_TYT_TEM_05,2025,TYT,TEM,5,Temel Matematik,image,True,E
+2025_TYT_TEM_06,2025,TYT,TEM,6,Temel Matematik,image,True,C
+2025_TYT_TEM_07,2025,TYT,TEM,7,Temel Matematik,image,True,B
+2025_TYT_TEM_08,2025,TYT,TEM,8,Temel Matematik,image,True,D
+2025_TYT_TEM_09,2025,TYT,TEM,9,Temel Matematik,image,True,A
+2025_TYT_TEM_10,2025,TYT,TEM,10,Temel Matematik,image,True,E
+2025_TYT_TEM_11,2025,TYT,TEM,11,Temel Matematik,image,True,A
+2025_TYT_TEM_12,2025,TYT,TEM,12,Temel Matematik,image,True,E
+2025_TYT_TEM_13,2025,TYT,TEM,13,Temel Matematik,image,True,C
+2025_TYT_TEM_14,2025,TYT,TEM,14,Temel Matematik,image,True,A
+2025_TYT_TEM_15,2025,TYT,TEM,15,Temel Matematik,image,True,C
+2025_TYT_TEM_16,2025,TYT,TEM,16,Temel Matematik,image,True,E
+2025_TYT_TEM_17,2025,TYT,TEM,17,Temel Matematik,image,True,B
+2025_TYT_TEM_18,2025,TYT,TEM,18,Temel Matematik,image,True,B
+2025_TYT_TEM_19,2025,TYT,TEM,19,Temel Matematik,image,True,C
+2025_TYT_TEM_20,2025,TYT,TEM,20,Temel Matematik,image,True,B
+2025_TYT_TEM_21,2025,TYT,TEM,21,Temel Matematik,image,True,E
+2025_TYT_TEM_22,2025,TYT,TEM,22,Temel Matematik,image,True,A
+2025_TYT_TEM_23,2025,TYT,TEM,23,Temel Matematik,image,True,D
+2025_TYT_TEM_24,2025,TYT,TEM,24,Temel Matematik,image,True,D
+2025_TYT_TEM_25,2025,TYT,TEM,25,Temel Matematik,image,True,D
+2025_TYT_TEM_26,2025,TYT,TEM,26,Temel Matematik,image,True,B
+2025_TYT_TEM_27,2025,TYT,TEM,27,Temel Matematik,image,True,B
+2025_TYT_TEM_28,2025,TYT,TEM,28,Temel Matematik,image,True,A
+2025_TYT_TEM_29,2025,TYT,TEM,29,Temel Matematik,image,True,C
+2025_TYT_TEM_30,2025,TYT,TEM,30,Temel Matematik,image,True,B
+2025_TYT_TEM_31,2025,TYT,TEM,31,Temel Matematik,image,True,D
+2025_TYT_TEM_32,2025,TYT,TEM,32,Temel Matematik,image,True,D
+2025_TYT_TEM_33,2025,TYT,TEM,33,Temel Matematik,image,True,E
+2025_TYT_TEM_34,2025,TYT,TEM,34,Temel Matematik,image,True,D
+2025_TYT_TEM_35,2025,TYT,TEM,35,Temel Matematik,image,True,A
+2025_TYT_TEM_36,2025,TYT,TEM,36,Temel Matematik,image,True,E
+2025_TYT_TEM_37,2025,TYT,TEM,37,Temel Matematik,image,True,B
+2025_TYT_TEM_38,2025,TYT,TEM,38,Temel Matematik,image,True,C
+2025_TYT_TEM_39,2025,TYT,TEM,39,Temel Matematik,image,True,D
+2025_TYT_TEM_40,2025,TYT,TEM,40,Temel Matematik,image,True,B
+2025_TYT_TÜR_01,2025,TYT,TÜR,1,Türkçe,text,True,B
+2025_TYT_TÜR_02,2025,TYT,TÜR,2,Türkçe,text,True,C
+2025_TYT_TÜR_03,2025,TYT,TÜR,3,Türkçe,text,True,B
+2025_TYT_TÜR_04,2025,TYT,TÜR,4,Türkçe,text,True,B
+2025_TYT_TÜR_05,2025,TYT,TÜR,5,Türkçe,text,True,D
+2025_TYT_TÜR_06,2025,TYT,TÜR,6,Türkçe,text,True,A
+2025_TYT_TÜR_07,2025,TYT,TÜR,7,Türkçe,text,True,E
+2025_TYT_TÜR_08,2025,TYT,TÜR,8,Türkçe,text,True,D
+2025_TYT_TÜR_09,2025,TYT,TÜR,9,Türkçe,text,True,B
+2025_TYT_TÜR_10,2025,TYT,TÜR,10,Türkçe,text,True,A
+2025_TYT_TÜR_11,2025,TYT,TÜR,11,Türkçe,text,True,C
+2025_TYT_TÜR_12,2025,TYT,TÜR,12,Türkçe,text,True,D
+2025_TYT_TÜR_13,2025,TYT,TÜR,13,Türkçe,text,True,D
+2025_TYT_TÜR_14,2025,TYT,TÜR,14,Türkçe,text,True,B
+2025_TYT_TÜR_15,2025,TYT,TÜR,15,Türkçe,text,True,C
+2025_TYT_TÜR_16,2025,TYT,TÜR,16,Türkçe,text,True,A
+2025_TYT_TÜR_17,2025,TYT,TÜR,17,Türkçe,text,True,C
+2025_TYT_TÜR_18,2025,TYT,TÜR,18,Türkçe,text,True,E
+2025_TYT_TÜR_19,2025,TYT,TÜR,19,Türkçe,text,True,D
+2025_TYT_TÜR_20,2025,TYT,TÜR,20,Türkçe,text,True,D
+2025_TYT_TÜR_21,2025,TYT,TÜR,21,Türkçe,text,True,B
+2025_TYT_TÜR_22,2025,TYT,TÜR,22,Türkçe,text,True,C
+2025_TYT_TÜR_23,2025,TYT,TÜR,23,Türkçe,text,True,E
+2025_TYT_TÜR_24,2025,TYT,TÜR,24,Türkçe,text,True,C
+2025_TYT_TÜR_25,2025,TYT,TÜR,25,Türkçe,text,True,D
+2025_TYT_TÜR_26,2025,TYT,TÜR,26,Türkçe,text,True,A
+2025_TYT_TÜR_27,2025,TYT,TÜR,27,Türkçe,text,True,C

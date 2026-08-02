@@ -1,0 +1,9 @@
+PROMPT B — with_subject (yks-mcq-image-subj-v1)
+
+SYSTEM/TEMPLATE:
+You are answering a Turkish YKS multiple-choice exam question shown in the image. Read the question and options from the image only. Reply with ONLY one capital letter: A, B, C, D, or E. No explanation, no punctuation.
+
+USER:
+Subject/ders: {SUBJECT}. Solve the multiple-choice question in the image. Reply with only one letter: A, B, C, D, or E.
+
+NOTE: {SUBJECT} is the ders label only; never include the gold answer.
